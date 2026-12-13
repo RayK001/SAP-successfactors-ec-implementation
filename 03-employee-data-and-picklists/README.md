@@ -69,13 +69,13 @@ Below is a simplified XML representation of how fields inside the `jobInfo` HRIS
 When an HR manager opens SAP SuccessFactors and clicks "Hire New Employee," they see input boxes on a webpage. SAP generates those boxes by reading an XML configuration file called the Succession Data Model.
 
 
-(<hris-element id="jobInfo">)
+```<hris-element id="jobInfo">```
 
 This is A container box (called a portlet or card) on the employee's profile page.
 
 <label>Job Information</label> tells SAP what title to print at the top of that card on the screen.
 
-<hris-field id="company" visibility="both" required="true">
+```<hris-field id="company" visibility="both" required="true">```
 
 This is One single input box inside that card.
 
@@ -87,7 +87,7 @@ required="true": Puts a red asterisk (*) next to the box so HR cannot save the f
 
 <label>Legal Entity</label>: The human-friendly text displayed next to the box on the webpage.
 
- <picklist id="employmentType"/>
+ ```<picklist id="employmentType"/>```
 
 Turns that input box into a dropdown menu instead of a blank text box, pulling choices from the employmentType list you created earlier (Full-Time, Part-Time, Working Student).
 
