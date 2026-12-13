@@ -91,5 +91,5 @@ required="true": Puts a red asterisk (*) next to the box so HR cannot save the f
 
 Turns that input box into a dropdown menu instead of a blank text box, pulling choices from the employmentType list you created earlier (Full-Time, Part-Time, Working Student).
 
-required="false" (on probation-period-end-date)
+```required="false" (on probation-period-end-date)```
 Makes the box optional so HR can save the form even if the field is empty (or while waiting for an automated rule to fill it in).
