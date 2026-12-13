@@ -93,3 +93,7 @@ Turns that input box into a dropdown menu instead of a blank text box, pulling c
 
 ```required="false" (on probation-period-end-date)```
 Makes the box optional so HR can save the form even if the field is empty (or while waiting for an automated rule to fill it in).
+
+## NOTE
+
+Today's SAP lets you edit many of these settings using point-and-click menus in Manage Business Configuration (BCUI), which automatically updates this exact XML file in the background.
